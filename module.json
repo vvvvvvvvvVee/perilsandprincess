@@ -1,0 +1,33 @@
+{
+  "id": "perils-and-princesses",
+  "title": "Perils & Princesses",
+  "description": "A complete system implementation for Perils & Princesses, the fairytale adventure RPG by Ryan Lynch.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "10",
+    "verified": "12"
+  },
+  "authors": [
+    {
+      "name": "P&P Community"
+    }
+  ],
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/perils-princesses.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "princess": {
+        "types": ["princess"],
+        "label": "Princess"
+      }
+    }
+  },
+  "flags": {}
+}
